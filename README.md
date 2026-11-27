@@ -17,7 +17,18 @@ A graphical desktop action-platformer inspired by **Hollow Knight**, developed i
 
 ## Screenshots
 
-_Add gameplay screenshots here to show the main menu, a gameplay scene, and the False Knight encounter._
+### Main Menu
+![Hollow Knight-inspired game main menu](main_menu.png)
+
+### Settings and Customization
+![Settings screen showing audio, brightness, language, theme, and control options](setting.png)
+
+### Boss Encounter
+![False Knight boss encounter](boss.png)
+
+### Platforming Gameplay
+![Platforming gameplay scene](gameplay.png)
+
 
 ## Technology Stack
 
